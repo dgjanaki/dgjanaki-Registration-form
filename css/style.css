@@ -1,0 +1,206 @@
+/* Simple table-based registration form with one accent colour. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 28px 14px;
+    background: #ffffff;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.page {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 8px;
+    color: #315f7d;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+h2 {
+    margin: 0 0 18px;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-table,
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #888888;
+}
+
+.form-table th,
+.form-table td,
+.result-table th,
+.result-table td {
+    padding: 10px 12px;
+    border: 1px solid #aaaaaa;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.form-table th,
+.result-table th {
+    width: 34%;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    display: block;
+    width: 100%;
+    min-height: 36px;
+    padding: 7px 9px;
+    border: 1px solid #888888;
+    border-radius: 2px;
+    background: #ffffff;
+    color: #000000;
+    font: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #315f7d;
+    outline-offset: 1px;
+}
+
+.declaration-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.declaration-label input {
+    margin: 4px 0 0;
+}
+
+.field-error {
+    display: block;
+    margin-top: 3px;
+    color: #315f7d;
+    font-size: 12px;
+}
+
+.invalid {
+    border-color: #315f7d !important;
+    outline: 1px solid #315f7d;
+}
+
+.button-cell {
+    text-align: center !important;
+}
+
+button,
+.back-link {
+    display: inline-block;
+    min-width: 92px;
+    margin: 2px 5px;
+    padding: 8px 18px;
+    border: 1px solid #315f7d;
+    border-radius: 2px;
+    background: #315f7d;
+    color: #ffffff;
+    font: inherit;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button.reset-button {
+    background: #ffffff;
+    color: #315f7d;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.result-page h1 {
+    margin-bottom: 12px;
+}
+
+.result-page p {
+    margin: 10px 0 16px;
+}
+
+.success-text {
+    text-align: center;
+}
+
+.error-list {
+    padding-left: 24px;
+}
+
+.back-row {
+    text-align: center;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 18px 9px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .form-table,
+    .form-table tbody,
+    .form-table tr,
+    .form-table th,
+    .form-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .form-table tr {
+        border-bottom: 1px solid #aaaaaa;
+    }
+
+    .form-table th {
+        border: 0;
+        padding-bottom: 3px;
+    }
+
+    .form-table td {
+        border: 0;
+        padding-top: 3px;
+    }
+
+    .form-table .button-cell {
+        border-top: 1px solid #aaaaaa;
+        padding: 12px 6px;
+    }
+
+    .result-table th,
+    .result-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .result-table th {
+        border-bottom: 0;
+        padding-bottom: 3px;
+    }
+
+    .result-table td {
+        border-top: 0;
+        padding-top: 3px;
+    }
+}
